@@ -1,0 +1,9 @@
+Geo Experiment Market Design
+Copyright (c) 2026 guyfinland60-cpu
+
+Original Python implementation and synthetic series for the Ryze GitHub
+portfolio. Distributed under MIT. This is a single-donor fit screening
+heuristic. No GeoLift, Google Research, or other third-party code or data was
+copied. Background references checked on 2026-12-02:
+https://research.google/pubs/a-time-based-regression-matched-markets-approach-for-designing-geo-experiments/
+https://facebookincubator.github.io/GeoLift/docs/Methodology/

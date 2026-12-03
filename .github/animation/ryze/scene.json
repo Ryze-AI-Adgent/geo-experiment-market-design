@@ -1,0 +1,50 @@
+{
+  "id": "N07",
+  "title": "Geo experiment market design",
+  "prompt": "Choose clean control markets for the geo test.",
+  "left_title": "Manual holdout check",
+  "right_title": "Local design CLI",
+  "left_steps": [
+    "Open market outcomes and design rules",
+    "Drop controls with likely spillover",
+    "Compare fit on the untouched holdout"
+  ],
+  "right_steps": [
+    "Select outcomes CSV and design YAML",
+    "Run design.py to score eligible controls"
+  ],
+  "left_note": "Use the same historical holdout weeks.",
+  "right_note": "Same synthetic outcomes and exclusion rules.",
+  "right_kind": "verified_local",
+  "result_title": "Selected controls · holdout RMSE",
+  "result_caption": "Local example · synthetic data",
+  "rows": [
+    [
+      "candidate-a → donor-a",
+      "2"
+    ],
+    [
+      "candidate-b → donor-b",
+      "2"
+    ],
+    [
+      "Spillover control",
+      "Excluded"
+    ]
+  ],
+  "evidence": "README.md#quick-start; design.py; examples/design.yaml",
+  "icon": "logo-sq.png",
+  "left_action": "files",
+  "files": [
+    "geo-week.csv",
+    "design.yaml"
+  ],
+  "left_origin": "Geo experiment inputs",
+  "left_target": "Holdout review",
+  "left_button": "Compare donors",
+  "right_actor": "Geo design CLI",
+  "right_state": "Historical panel and rules selected",
+  "right_button": "Score donors",
+  "right_progress": "Applying exclusions and scoring fit",
+  "right_done": "Two donors selected"
+}

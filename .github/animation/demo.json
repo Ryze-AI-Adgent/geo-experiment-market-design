@@ -1,0 +1,27 @@
+{
+  "title": "Screen donor markets for a geo test",
+  "mode": "Local Python / synthetic market panel and untouched holdout",
+  "command": "python -B design.py --panel examples/geo-week.csv --design examples/design.yaml",
+  "result": [
+    [
+      "green",
+      "design_passed"
+    ],
+    [
+      "amber",
+      "Excluded pair: candidate-a / donor-0-spill (spillover)"
+    ],
+    [
+      "text",
+      "candidate-a + donor-a: holdout RMSE 2.00"
+    ],
+    [
+      "text",
+      "candidate-b + donor-b: holdout RMSE 2.00"
+    ]
+  ],
+  "exit_code": 0,
+  "footer": "Selected fields from the actual output of the synthetic fixture.",
+  "alt": "The design excludes the candidate-a / donor-0-spill pair for spillover and reports holdout RMSE of two for both selected pairs.",
+  "capture_source_commit": "28c28bf1adefb81fc5ca63a9200d95ecb328a062"
+}

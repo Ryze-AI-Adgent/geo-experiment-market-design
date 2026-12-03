@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "candidates": [
+    "candidate-a",
+    "candidate-b"
+  ],
+  "donors": [
+    "donor-a",
+    "donor-b",
+    "donor-0-spill"
+  ],
+  "exclusions": [
+    {
+      "candidate": "candidate-a",
+      "donor": "donor-0-spill",
+      "reason": "spillover"
+    }
+  ],
+  "train_start": "2026-01-05",
+  "holdout_start": "2026-02-16",
+  "pre_period_end": "2026-02-23",
+  "max_train_nrmse": 0.03,
+  "max_holdout_nrmse": 0.03,
+  "permutation": {
+    "draws": 39,
+    "seed": 42,
+    "block_weeks": 2
+  }
+}
